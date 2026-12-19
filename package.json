@@ -36,7 +36,7 @@
 		"next": "16.5.3",
 		"pg": "8.23.1",
 		"postcss": "8.5.35",
-		"radix-ui": "1.9.0",
+		"radix-ui": "1.9.1",
 		"react": "19.3.1",
 		"react-dom": "19.3.1",
 		"react-hot-toast": "2.6.1",
